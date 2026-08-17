@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>SimRacingController.App</RootNamespace>
+    <AssemblyName>SimRacingController</AssemblyName>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <!-- WinForms requires the Windows Desktop SDK: build this project on Windows. -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SimRacingController.Core\SimRacingController.Core.csproj" />
+    <ProjectReference Include="..\SimRacingController.Devices\SimRacingController.Devices.csproj" />
+  </ItemGroup>
+
+</Project>

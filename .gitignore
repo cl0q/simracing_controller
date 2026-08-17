@@ -1,0 +1,19 @@
+# .NET build output
+bin/
+obj/
+publish/
+artifacts/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Local profiles/test data on dev machines
+*.local.json

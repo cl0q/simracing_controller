@@ -1,0 +1,35 @@
+{
+  "Name": "Assetto Corsa",
+  "PedalDeviceGuid": null,
+  "PedalDeviceName": null,
+  "XboxPadIndex": null,
+  "OutputMode": "Sticks",
+  "PollIntervalMs": 8,
+  "Throttle": {
+    "AxisIndex": null,
+    "Invert": false,
+    "RawMin": 0,
+    "RawMax": 65535,
+    "Deadzone": 0.01,
+    "CurveExponent": 1,
+    "SmoothingMs": 20
+  },
+  "Brake": {
+    "AxisIndex": null,
+    "Invert": false,
+    "RawMin": 0,
+    "RawMax": 65535,
+    "Deadzone": 0.01,
+    "CurveExponent": 1.6,
+    "SmoothingMs": 30
+  },
+  "Clutch": {
+    "AxisIndex": null,
+    "Invert": false,
+    "RawMin": 0,
+    "RawMax": 65535,
+    "Deadzone": 0.02,
+    "CurveExponent": 1,
+    "SmoothingMs": 20
+  }
+}

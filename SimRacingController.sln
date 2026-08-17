@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{CE162F8F-BAC7-4B51-86E7-CF8C93F196D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimRacingController.Core", "src\SimRacingController.Core\SimRacingController.Core.csproj", "{0098AF98-D361-4C67-B84B-7CFD8A94DFE7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimRacingController.Devices", "src\SimRacingController.Devices\SimRacingController.Devices.csproj", "{6282EBB1-D0CC-4701-A4EC-CC967E0D8084}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimRacingController.App", "src\SimRacingController.App\SimRacingController.App.csproj", "{BB9C3D53-C052-4E78-AE27-9F8EA8428090}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{F83A4651-95D7-4D7E-9865-8884A57E5A9B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimRacingController.Core.Tests", "tests\SimRacingController.Core.Tests\SimRacingController.Core.Tests.csproj", "{B2131BC9-6C52-4689-AAA9-9EB1265A5A0B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0098AF98-D361-4C67-B84B-7CFD8A94DFE7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0098AF98-D361-4C67-B84B-7CFD8A94DFE7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0098AF98-D361-4C67-B84B-7CFD8A94DFE7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0098AF98-D361-4C67-B84B-7CFD8A94DFE7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6282EBB1-D0CC-4701-A4EC-CC967E0D8084}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6282EBB1-D0CC-4701-A4EC-CC967E0D8084}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6282EBB1-D0CC-4701-A4EC-CC967E0D8084}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6282EBB1-D0CC-4701-A4EC-CC967E0D8084}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB9C3D53-C052-4E78-AE27-9F8EA8428090}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB9C3D53-C052-4E78-AE27-9F8EA8428090}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB9C3D53-C052-4E78-AE27-9F8EA8428090}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB9C3D53-C052-4E78-AE27-9F8EA8428090}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2131BC9-6C52-4689-AAA9-9EB1265A5A0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2131BC9-6C52-4689-AAA9-9EB1265A5A0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2131BC9-6C52-4689-AAA9-9EB1265A5A0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2131BC9-6C52-4689-AAA9-9EB1265A5A0B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0098AF98-D361-4C67-B84B-7CFD8A94DFE7} = {CE162F8F-BAC7-4B51-86E7-CF8C93F196D7}
+		{6282EBB1-D0CC-4701-A4EC-CC967E0D8084} = {CE162F8F-BAC7-4B51-86E7-CF8C93F196D7}
+		{BB9C3D53-C052-4E78-AE27-9F8EA8428090} = {CE162F8F-BAC7-4B51-86E7-CF8C93F196D7}
+		{B2131BC9-6C52-4689-AAA9-9EB1265A5A0B} = {F83A4651-95D7-4D7E-9865-8884A57E5A9B}
+	EndGlobalSection
+EndGlobal
